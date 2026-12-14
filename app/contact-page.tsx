@@ -5,7 +5,7 @@ import { Arrow, Icon } from "./icons";
 import { QuoteForm } from "./quote-form";
 
 export function ContactPage() {
-  const directions = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
+  const directions = companyContact.mapsUrl;
   return <main id="main" className="contact-page">
     <section className="contact-hero"><div className="container">
       <div className="breadcrumb"><Link href="/">Home</Link><span>/</span>Contact Us</div>
@@ -16,7 +16,7 @@ export function ContactPage() {
 
     <section className="contact-body"><div className="container">
       <div className="contact-methods">
-        <div className="contact-method"><span className="contact-method-icon"><Icon name="phone" /></span><div><span className="contact-kicker">CALL OUR TEAM</span><h2>Talk to Kamlesh</h2>{companyContact.phones.map(phone => <a key={phone.href} href={phone.href}>{phone.label}</a>)}</div></div>
+        <div className="contact-method"><span className="contact-method-icon"><Icon name="phone" /></span><div><span className="contact-kicker">CALL OUR TEAM</span><h2>Talk to Vaibhav Garg</h2>{companyContact.phones.map(phone => <a key={phone.href} href={phone.href}>{phone.label}</a>)}</div></div>
         <div className="contact-method"><span className="contact-method-icon"><Icon name="mail" /></span><div><span className="contact-kicker">PRODUCT & TECHNICAL ENQUIRIES</span><h2>Write to us</h2><a href={`mailto:${companyContact.email}`}>{companyContact.email}</a><p>Share drawings and application details.</p></div></div>
         <a className="contact-method contact-method-whatsapp" href="https://wa.me/919311742040" target="_blank" rel="noreferrer"><span className="contact-method-icon"><Icon name="chat" /></span><div><span className="contact-kicker">LET’S CONNECT</span><h2>Chat on WhatsApp <Arrow /></h2><p>Start a conversation with our team.</p></div></a>
       </div>

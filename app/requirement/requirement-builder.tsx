@@ -165,7 +165,7 @@ export function RequirementBuilder() {
         </div>
         </section>
       </form>
-      <aside className="req-sidebar"><div className="req-summary-card"><div className="eyebrow">YOUR REQUIREMENT</div><h3>Your configuration</h3><p className="req-summary-intro">Your selections update here as you fill in the form.</p><dl className="req-summary-list">{rows.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl><div className="req-advice"><Icon name="support" /><div><strong>Need help choosing?</strong><a href="tel:+919311742040">Talk to Kamlesh<br />+91 9311742040</a></div></div></div></aside>
+      <aside className="req-sidebar"><div className="req-summary-card"><div className="eyebrow">YOUR REQUIREMENT</div><h3>Your configuration</h3><p className="req-summary-intro">Your selections update here as you fill in the form.</p><dl className="req-summary-list">{rows.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl><div className="req-advice"><Icon name="support" /><div><strong>Need help choosing?</strong><a href="tel:+919311742040">Talk to Vaibhav Garg<br />+91 9311742040</a></div></div></div></aside>
     </div>
   </div></section>;
 }

@@ -7,6 +7,7 @@ export const companyContact = {
   website: "www.techactuation.com",
   websiteUrl: "https://www.techactuation.com",
   gstin: "06ABBFT1911B1ZU",
+  mapsUrl: "https://maps.google.com/?q=28.349529,77.374184",
 };
 export const address = "Shop No. 4, 5, Bhoopgarh, Neemka, Near Indian Oil Petrol Pump, Opp. Swastik Lazer Company, Tigaon Road, Ballabhgarh, Faridabad, Haryana – 121004, India.";
 export const products = [
